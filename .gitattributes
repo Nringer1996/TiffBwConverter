@@ -1,0 +1,15 @@
+# Textdateien im Repository mit LF speichern, beim Auschecken plattformgerecht (Windows: CRLF)
+* text=auto
+
+*.cs      text diff=csharp
+*.csproj  text
+*.sln     text eol=crlf
+*.config  text
+*.md      text
+*.py      text
+
+# Binärdateien
+*.tif     binary
+*.tiff    binary
+*.png     binary
+*.zip     binary
